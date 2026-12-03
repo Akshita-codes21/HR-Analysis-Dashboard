@@ -16,9 +16,6 @@ This project is an interactive HR Analytics Dashboard developed using Microsoft 
 - Employee distribution analysis
 - Interactive charts and visualizations
 
-## 📷 Dashboard Preview
-![HR Dashboard](hr-dashboard-preview.png)
-
 ## 📁 Project Files
 - HR Dashboard (.pbix)
 - HR Dataset (if included)
