@@ -16,12 +16,6 @@ This project is an interactive HR Analytics Dashboard developed using Microsoft 
 - Employee distribution analysis
 - Interactive charts and visualizations
 
-## 📁 Project Files
-- HR Dashboard (.pbix)
-- HR Dataset (if included)
-- Dashboard Screenshot
-- Project Documentation
-
 ## 🎯 Project Objective
 To analyze employee data, understand workforce patterns, and support data-driven HR decision-making.
 
